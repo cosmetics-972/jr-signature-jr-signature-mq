@@ -1,231 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f6efe3">
+<meta name="description" content="JR Signature — Martinique. Minceur, formes et cheveux afro. Routine simple, accompagnement, commande sur WhatsApp.">
 <title>JR Signature — Révélez votre beauté | Martinique</title>
-<meta name="description" content="JR Signature, beauté et bien-être au Lamentin, Martinique. Contactez-nous sur WhatsApp.">
-<link rel="icon" type="image/png" href="favicon.png">
-<meta property="og:title" content="JR Signature — Révélez votre beauté">
-<meta property="og:image" content="logo.jpg">
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:#fff8fb;color:#29202a;line-height:1.5}
-.top{background:white;text-align:center;padding:12px 10px 4px}
-.top img{height:90px;width:auto;max-width:90%}
-nav{background:white;padding:12px;text-align:center;position:sticky;top:0;box-shadow:0 2px 8px #ddd;z-index:5}
-nav a{color:#a31960;text-decoration:none;margin:0 9px;font-weight:bold;display:inline-block;padding:2px 0}
-.hero{text-align:center;padding:48px 18px;background:linear-gradient(135deg,#ffe2ef,#fff5dc)}
-.hero h1{font-family:Georgia,serif;color:#a31960;font-size:34px;margin:0 0 6px}
-.hero h1 span{display:block;font-size:22px;color:#b8860b;font-style:italic;margin-top:6px}
-.btn{display:inline-block;background:#a31960;color:white;padding:13px 22px;border:0;border-radius:25px;text-decoration:none;font-weight:bold;cursor:pointer;font-size:15px;margin:4px}
-.btn.alt{background:white;color:#a31960;border:2px solid #a31960}
-.btn.wa{background:#1f9d55}
-section{padding:34px 16px;max-width:1050px;margin:auto}
-h2{text-align:center;color:#a31960;font-family:Georgia,serif}
-.lead{text-align:center;max-width:640px;margin:0 auto 22px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.product{background:white;border-radius:18px;padding:18px;text-align:center;box-shadow:0 3px 15px #ead5df}
-.product .picture{display:block;background:#fff0f6;border-radius:12px;overflow:hidden}
-.product img{width:100%;height:auto;display:block}
-.product h3{color:#a31960;font-size:17px}
-.price{font-size:22px;font-weight:bold;color:#a31960;margin-bottom:6px}
-select{width:100%;padding:11px;border-radius:12px;border:1px solid #e6bfd2;font-size:15px;margin-top:8px;background:white}
-.tag{display:inline-block;background:#fff0f6;color:#a31960;border-radius:12px;padding:3px 10px;font-size:13px;font-weight:bold}
-.note{background:white;border-left:5px solid #e83d91;border-radius:12px;padding:16px 18px;box-shadow:0 3px 15px #ead5df}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.step{background:white;border-radius:18px;padding:18px;box-shadow:0 3px 15px #ead5df}
-.step b{font-size:28px;color:#e83d91;font-family:Georgia,serif}
-.step h3{margin:4px 0;color:#a31960}
-.cart{background:#fff0f6;border-radius:18px;padding:20px;margin-top:24px}
-.cart p{display:flex;justify-content:space-between;gap:12px}
-.ship{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-.card{background:white;border-radius:18px;padding:18px;box-shadow:0 3px 15px #ead5df}
-.card h3{margin-top:0;color:#a31960}
-.card ul{list-style:none;padding:0;margin:0 0 10px}
-.card li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f3dce7}
-.card li b{color:#a31960}
-small{color:#765d69}
-.contact{text-align:center}
-.legal details{background:white;border-radius:12px;padding:12px 16px;margin:8px 0;box-shadow:0 2px 10px #ead5df}
-.legal summary{cursor:pointer;font-weight:bold;color:#a31960}
-footer{background:#8f124e;color:white;text-align:center;padding:26px 16px}
-footer a{color:#ffd9ea}
-</style>
+<link rel="icon" type="image/svg+xml" sizes="192x192" href="images/jr-favicon-192.svg">
+<link rel="apple-touch-icon" href="images/jr-favicon-180.svg">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<div class="top"><img src="logo.jpg" alt="JR Signature"></div>
-<nav>
-<a href="#boutique">Boutique</a>
-<a href="#commande">Commander</a>
-<a href="#livraison">Livraison</a>
-<a href="#contact">Contact</a>
-<a href="#legal">Informations légales</a>
-</nav>
-
-<div class="hero">
-<h1>Révélez votre beauté<span>votre beauté, notre priorité</span></h1>
-<p>Beauté, bien-être et confiance en soi. Des produits sélectionnés avec soin, depuis la Martinique.</p>
-<a class="btn" href="#boutique">Voir la boutique</a>
-<a class="btn alt" href="#contact">Nous contacter</a>
-</div>
-
-<section id="boutique">
-<h2>La boutique</h2>
-<p class="lead">Découvrez nos produits. Une question ou une envie ? Écrivez-nous sur WhatsApp, nous vous répondons directement.</p>
-<div class="products" id="products"></div>
+<header class="top">
+  <img class="sig" src="images/jr-signature-transparent.svg" alt="JR Signature">
+  <nav><a href="#gammes">Gammes</a><a href="#boutique">Boutique</a><a href="#commander">Commander</a></nav>
+  <a class="btn" href="https://wa.me/596696058325" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+<section class="hero">
+  <img src="images/banniere-jr-signature.svg" alt="JR Signature, Minceur, Formes, Cheveux afro, Martinique">
+  <div class="hero-cta">
+    <a class="btn big" href="#boutique">Découvrir la boutique</a>
+    <a class="btn big ghost" href="https://wa.me/596696058325" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+  </div>
 </section>
-
-<section>
-<h2>Conseils &amp; précautions</h2>
-<div class="note">Hydratez-vous régulièrement. Respectez les conseils figurant sur l’emballage de chaque produit. Par précaution, certains produits sont déconseillés aux femmes enceintes ou allaitantes et aux personnes ayant des problèmes de santé. En cas de doute, demandez conseil à un professionnel de santé.</div>
+<section class="offer">
+  <p class="kicker">Offre du moment</p>
+  <h2>Pack Découverte — 77,77 €</h2>
+  <p>Routine minceur simple + accompagnement, pour commencer sans se compliquer la vie.</p>
+  <a class="btn big" href="https://wa.me/596696058325?text=Bonjour%20JR%20Signature%2C%20je%20veux%20le%20Pack%20D%C3%A9couverte" target="_blank" rel="noopener">Écris PACK sur WhatsApp</a>
+  <a class="btn big ghost" href="#boutique">Voir la boutique</a>
 </section>
-
-<section id="commande">
-<h2>Comment commander ?</h2>
-<div class="steps">
-<div class="step"><b>01</b><h3>Choisissez</h3><p>Parcourez la boutique et ajoutez vos produits favoris au panier.</p></div>
-<div class="step"><b>02</b><h3>Écrivez-nous</h3><p>Envoyez votre liste à JR Signature via WhatsApp : nous confirmons la disponibilité, le prix et la livraison.</p></div>
-<div class="step"><b>03</b><h3>Réglez</h3><p>Nous vous indiquons les moyens de paiement avant la validation de votre commande.</p></div>
-</div>
-<div class="cart">
-<h3 style="margin-top:0;color:#a31960">Mon panier 🛍️</h3>
-<div id="cart-items">Votre panier est vide.</div>
-<hr>
-<p><strong>Total (hors livraison)</strong><strong id="total">0,00 €</strong></p>
-<button class="btn wa" onclick="orderWhatsApp()">Commander sur WhatsApp</button>
-</div>
+<section id="gammes" class="gammes">
+  <h2>Nos gammes</h2>
+  <div class="grid3">
+    <article><h3>Minceur</h3><p>Ventre plat, détox et routines simples, en douceur et avec régularité.</p></article>
+    <article><h3>Formes</h3><p>Reprendre des formes et du galbe, avec une routine régulière et un accompagnement.</p></article>
+    <article><h3>Cheveux afro</h3><p>Soins naturels pour cheveux crépus : hydratation, douceur et pousse.</p></article>
+  </div>
 </section>
-
-<section id="livraison">
-<h2>Livraison &amp; retrait</h2>
-<div class="ship">
-<div class="card"><h3>Martinique, Guadeloupe, Guyane</h3>
-<ul><li>0 à 0,5 kg<b>10,90 €</b></li><li>0,5 à 2 kg<b>14,90 €</b></li><li>2 à 5 kg<b>17,90 €</b></li><li>5 kg ou plus<b>27,90 €</b></li></ul>
-<small>Colissimo suivi. Délai indicatif : 7 à 10 jours après l’expédition, hors jours fériés et délais de douane.</small></div>
-<div class="card"><h3>France métropolitaine</h3>
-<ul><li>0 à 0,5 kg<b>16,90 €</b></li><li>0,5 à 1 kg<b>16,90 €</b></li><li>1 kg ou plus<b>19,90 €</b></li></ul>
-<small>Colissimo suivi. Délai indicatif : 15 à 20 jours après l’expédition, hors jours fériés et délais de douane.</small></div>
-<div class="card"><h3>Retrait</h3>
-<p>Retrait à Main Propre, 97232 Le Lamentin, après confirmation de votre commande sur WhatsApp au 0696 02 96 42, sous 48 h hors week-end et jours fériés. Frais de préparation : 12 €.</p></div>
-<div class="card"><h3>Paiement</h3>
-<p>Paiement en 1 fois par carte. Paiement en 3 à 4 fois dès 150 € et jusqu’à 12 fois dès 200 €, par lien de paiement en ligne ; les frais sont détaillés avant paiement.</p></div>
-</div>
+<section id="boutique" class="shop">
+  <h2>La boutique</h2>
+  <p>Découvre nos produits, dont les nouveautés JR Signature. Une question ? Écris-nous sur WhatsApp au 06 96 05 83 25, on te répond directement.</p>
+  <div class="filters"><button class="filter active" data-filter="Tout">Tout</button><button class="filter" data-filter="Offres">Offres</button><button class="filter" data-filter="Minceur">Minceur</button><button class="filter" data-filter="Formes">Formes</button><button class="filter" data-filter="Cheveux afro">Cheveux afro</button><button class="filter" data-filter="Soins & bien-être">Soins & bien-être</button></div>
+  <div class="cards"><article class="card" data-cat="Offres"><span class="badge">Nouveau</span><img src="pack-decouverte.jpg" alt="Pack Découverte" loading="lazy" onerror="this.remove()"><h3>Pack Découverte</h3><p class="cat">Offres</p><p>Routine minceur simple + accompagnement pour bien commencer.</p><p class="price">77,77 €</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Pack Découverte" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Offres"><span class="badge">Nouveau</span><img src="gamme-ventre-plat.jpg" alt="Gamme Ventre Plat" loading="lazy" onerror="this.remove()"><h3>Gamme Ventre Plat</h3><p class="cat">Offres</p><p>Liquide purgatif 1 L, gélules minceur et crème chauffante, en 3 étapes.</p><p class="price">145,90 €</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Gamme Ventre Plat" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Flat Tummy Garcinia Cambogia</h3><p class="cat">Minceur</p><p>Detox, coupe faim, minceur, perte de poids, action rapide, brûle graisse. Dosage : 60 comprimés.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Flat Tummy Garcinia Cambogia" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>7 Days Slim Plus Fat Burner</h3><p class="cat">Minceur</p><p>Brûle graisse 7 jours, detox, Fast Healthy Detox. Dosage : 60 comprimés.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : 7 Days Slim Plus Fat Burner" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Kit 14 Day Slim + Hot Cream</h3><p class="cat">Minceur</p><p>Capsules 14 Day Slim 400 mg / 60 capsules et crème amincissante Hot Cream 100 ml. Programme de 14 jours.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Kit 14 Day Slim + Hot Cream" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Boisson Slim Fast verte</h3><p class="cat">Minceur</p><p>Boisson liquide minceur à base de plantes, détox naturelle, santé digestive, stimule le métabolisme.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Boisson Slim Fast verte" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Boisson Slim Fast rouge hibiscus</h3><p class="cat">Minceur</p><p>Version rouge à l&#x27;hibiscus / bissap, à base de plantes, détox naturelle et santé digestive.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Boisson Slim Fast rouge hibiscus" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><img src="bissap-slimming-powder.jpg" alt="Bissap Slimming Powder 150 g" loading="lazy" onerror="this.remove()"><h3>Bissap Slimming Powder 150 g</h3><p class="cat">Minceur</p><p>100 % naturel : ballonnements, ventre plus plat, affine le haut du corps, digestion. 1/2 cuillère par jour dans 250 ml d&#x27;eau.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Bissap Slimming Powder 150 g" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Tisane Minceur</h3><p class="cat">Minceur</p><p>Tisane minceur à l&#x27;hibiscus, au clou de girofle et à la menthe.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Tisane Minceur" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Bissap Feuille 100 g</h3><p class="cat">Minceur</p><p>Riche en vitamine C. Préparation : 1 L de jus avec 100 g, bouillir 10 minutes.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Bissap Feuille 100 g" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Infusion Wass Detox 100 g</h3><p class="cat">Minceur</p><p>Gingembre, moringa, baobab : énergie, digestion, immunité. Infuser 5 à 10 minutes.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Infusion Wass Detox 100 g" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Kinkéliba 50 g</h3><p class="cat">Minceur</p><p>Combretum Micranthum : digestion et bien-être. Infuser 3 à 5 minutes, citronnelle ou menthe.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Kinkéliba 50 g" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Sirop de Bissap</h3><p class="cat">Minceur</p><p>Sirop JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Sirop de Bissap" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Sirop au Gingembre</h3><p class="cat">Minceur</p><p>Sirop JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Sirop au Gingembre" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Sirop de Tamarin</h3><p class="cat">Minceur</p><p>Sirop JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Sirop de Tamarin" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Fessy</h3><p class="cat">Formes</p><p>Sirop bassin et fesses, 100 % naturel.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Fessy" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Sirop Essence Féminine</h3><p class="cat">Formes</p><p>Sirop JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Sirop Essence Féminine" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Laïdour</h3><p class="cat">Formes</p><p>Produit JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Laïdour" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Soins &amp; bien-être"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Cristaux de Menthe</h3><p class="cat">Soins &amp; bien-être</p><p>Produit JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Cristaux de Menthe" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Soins &amp; bien-être"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Savon au Curcuma</h3><p class="cat">Soins &amp; bien-être</p><p>Savon JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Savon au Curcuma" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Soins &amp; bien-être"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Savon Nila Bleu</h3><p class="cat">Soins &amp; bien-être</p><p>Savon JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Savon Nila Bleu" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Soins &amp; bien-être"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Debbitone Savon Miel</h3><p class="cat">Soins &amp; bien-être</p><p>Savon au miel JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Debbitone Savon Miel" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Soins &amp; bien-être"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Savon au Mbeurbeuf</h3><p class="cat">Soins &amp; bien-être</p><p>Savon JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Savon au Mbeurbeuf" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Soins &amp; bien-être"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Savon à la Carotte</h3><p class="cat">Soins &amp; bien-être</p><p>Savon JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Savon à la Carotte" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Cheveux afro"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Huile Dartrier</h3><p class="cat">Cheveux afro</p><p>Huile JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Huile Dartrier" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Cheveux afro"><span class="badge">Nouveau</span><div class="noimg" aria-hidden="true">JR<br>Signature</div><h3>Huile de Nigelle</h3><p class="cat">Cheveux afro</p><p>Huile JR Signature, étiquette refaite en JR Signature.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Huile de Nigelle" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><img src="bim-slimming.jpg" alt="Bim Slimming" loading="lazy" onerror="this.remove()"><h3>Bim Slimming</h3><p class="cat">Minceur</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Bim Slimming" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><img src="bim-activ-coupe-faim.jpg" alt="Bim Activ Coupe-Faim" loading="lazy" onerror="this.remove()"><h3>Bim Activ Coupe-Faim</h3><p class="cat">Minceur</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Bim Activ Coupe-Faim" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><img src="slimming-activ.jpg" alt="Slimming Activ" loading="lazy" onerror="this.remove()"><h3>Slimming Activ</h3><p class="cat">Minceur</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Slimming Activ" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><img src="eclair-coupe-faim.jpg" alt="Éclair Coupe-Faim" loading="lazy" onerror="this.remove()"><h3>Éclair Coupe-Faim</h3><p class="cat">Minceur</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Éclair Coupe-Faim" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><img src="gamme-minceur-complete.jpg" alt="Gamme Minceur Complète" loading="lazy" onerror="this.remove()"><h3>Gamme Minceur Complète</h3><p class="cat">Minceur</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Gamme Minceur Complète" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><img src="kit-patch-minceur.jpg" alt="Kit Patch Minceur" loading="lazy" onerror="this.remove()"><h3>Kit Patch Minceur</h3><p class="cat">Minceur</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Kit Patch Minceur" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Minceur"><img src="kit-ventre-plat.jpg" alt="Kit Ventre Plat" loading="lazy" onerror="this.remove()"><h3>Kit Ventre Plat</h3><p class="cat">Minceur</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Kit Ventre Plat" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Soins &amp; bien-être"><img src="ferticlean.jpg" alt="Ferticlean" loading="lazy" onerror="this.remove()"><h3>Ferticlean</h3><p class="cat">Soins &amp; bien-être</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Ferticlean" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><img src="creme-miracle.jpg" alt="Crème Miracle" loading="lazy" onerror="this.remove()"><h3>Crème Miracle</h3><p class="cat">Formes</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Crème Miracle" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><img src="kit-booster.jpg" alt="Kit Booster" loading="lazy" onerror="this.remove()"><h3>Kit Booster</h3><p class="cat">Formes</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Kit Booster" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><img src="kits-volume-galbe.jpg" alt="Kits Volume &amp; Galbe" loading="lazy" onerror="this.remove()"><h3>Kits Volume &amp; Galbe</h3><p class="cat">Formes</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Kits Volume &amp; Galbe" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><img src="pack-slimming-fessier.jpg" alt="Pack Slimming Fessier" loading="lazy" onerror="this.remove()"><h3>Pack Slimming Fessier</h3><p class="cat">Formes</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Pack Slimming Fessier" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><img src="sirop-3-en-1.jpg" alt="Sirop 3 en 1" loading="lazy" onerror="this.remove()"><h3>Sirop 3 en 1</h3><p class="cat">Formes</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Sirop 3 en 1" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Formes"><img src="sirop-prise-de-poids.jpg" alt="Sirop Prise de Poids" loading="lazy" onerror="this.remove()"><h3>Sirop Prise de Poids</h3><p class="cat">Formes</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Sirop Prise de Poids" target="_blank" rel="noopener">Commander sur WhatsApp</a></article>
+<article class="card" data-cat="Soins &amp; bien-être"><img src="kit-intime-mon-yoni.jpg" alt="Kit Intime Mon Yoni" loading="lazy" onerror="this.remove()"><h3>Kit Intime Mon Yoni</h3><p class="cat">Soins &amp; bien-être</p><p>Produit JR Signature, disponible sur commande.</p><a class="btn small" href="https://wa.me/596696058325?text=Bonjour JR Signature, je suis intéressée par : Kit Intime Mon Yoni" target="_blank" rel="noopener">Commander sur WhatsApp</a></article></div>
 </section>
-
-<section id="contact" class="contact">
-<h2>Votre beauté, notre priorité</h2>
-<p class="lead">Un avis ou une question ? Nous serons ravis d’échanger avec vous.</p>
-<a class="btn wa" href="https://wa.me/596696029642" target="_blank">Contacter JR Signature ↗</a>
-<h3 style="color:#a31960">À votre écoute</h3>
-<p>JR Signature · Le Lamentin, 97232 Martinique</p>
-<a class="btn alt" href="https://wa.me/596696029642" target="_blank">WhatsApp · 0696 02 96 42</a>
-<a class="btn alt" href="tel:+596696029642">Téléphone · 0696 02 96 42</a>
-<a class="btn alt" href="mailto:beautyglams972@gmail.com">beautyglams972@gmail.com</a>
+<section id="commander" class="order">
+  <h2>Comment commander ?</h2>
+  <div class="grid3">
+    <article><h3>1. Choisis</h3><p>Parcours la boutique et repère tes produits.</p></article>
+    <article><h3>2. Écris-nous</h3><p>Envoie ta liste sur WhatsApp au 06 96 05 83 25 : on confirme la disponibilité et la livraison.</p></article>
+    <article><h3>3. Règle</h3><p>On t'indique les moyens de paiement avant la validation de ta commande.</p></article>
+  </div>
+  <p class="precautions">Conseils &amp; précautions : hydrate-toi régulièrement et respecte les conseils figurant sur l'emballage de chaque produit. Par précaution, certains produits sont déconseillés aux femmes enceintes ou allaitantes et aux personnes ayant des problèmes de santé. En cas de doute, demande conseil à un professionnel de santé.</p>
 </section>
-
-<section id="legal" class="legal">
-<h2>Informations légales</h2>
-<details><summary>Mentions légales</summary><p>Site : JR Signature, 97232 Le Lamentin, Martinique, France.<br>Téléphone : 0696 02 96 42 · E-mail : beautyglams972@gmail.com</p></details>
-<details><summary>Conditions générales</summary><p>Chaque produit est présenté avec ses caractéristiques et son prix en euros. Les photographies sont illustratives. Les frais de livraison et de paiement fractionné sont indiqués avant validation de la commande.</p><p>Droit de rétractation : 14 jours à compter de la réception, sauf exceptions prévues par la loi. Garanties légales de conformité et contre les vices cachés.</p><p>Réclamations : beautyglams972@gmail.com ou 0696 02 96 42.</p></details>
-<details><summary>Politique de confidentialité</summary><p>Nous collectons uniquement les informations nécessaires pour traiter vos demandes et vos commandes (nom, adresse, e-mail, téléphone). Pour exercer vos droits : beautyglams972@gmail.com.</p></details>
-<details><summary>Politique de cookies</summary><p>Ce site n’utilise aucun cookie ni outil de mesure d’audience.</p></details>
+<section id="livraison" class="order">
+  <h2>Livraison &amp; retrait</h2>
+  <div class="grid3">
+    <article><h3>Martinique, Guadeloupe, Guyane</h3><p>0 à 0,5 kg : 10,90 € · 0,5 à 2 kg : 14,90 € · 2 à 5 kg : 17,90 € · 5 kg ou plus : 27,90 €. Colissimo suivi, délai indicatif 7 à 10 jours après l'expédition, hors jours fériés et délais de douane.</p></article>
+    <article><h3>France métropolitaine</h3><p>0 à 0,5 kg : 16,90 € · 0,5 à 1 kg : 16,90 € · 1 kg ou plus : 19,90 €. Colissimo suivi, délai indicatif 15 à 20 jours après l'expédition, hors jours fériés et délais de douane.</p></article>
+    <article><h3>Retrait &amp; paiement</h3><p>Retrait à Main Propre, 97232 Le Lamentin, après confirmation de ta commande sur WhatsApp, sous 48 h hors week-end et jours fériés. Frais de préparation : 12 €. Paiement en 1 fois par carte, ou en 3 à 4 fois dès 150 € et jusqu'à 12 fois dès 200 € par lien de paiement en ligne ; les frais sont détaillés avant paiement.</p></article>
+  </div>
 </section>
-
+<section id="legal" class="order">
+  <h2>Informations légales</h2>
+  <p><strong>Mentions légales</strong> — Site : JR Signature, 97232 Le Lamentin, Martinique, France. WhatsApp : 06 96 05 83 25.</p>
+  <p><strong>Conditions générales</strong> — Chaque produit est présenté avec ses caractéristiques. Les photographies sont illustratives. Les frais de livraison et de paiement fractionné sont indiqués avant validation de la commande. Droit de rétractation : 14 jours à compter de la réception, sauf exceptions prévues par la loi. Garanties légales de conformité et contre les vices cachés.</p>
+  <p><strong>Politique de confidentialité</strong> — Nous collectons uniquement les informations nécessaires pour traiter tes demandes et tes commandes (nom, adresse, e-mail, téléphone).</p>
+  <p><strong>Politique de cookies</strong> — Ce site n'utilise aucun cookie ni outil de mesure d'audience.</p>
+</section>
 <footer>
-<strong>JR Signature</strong>
-<p>Révélez votre beauté · Votre beauté, notre priorité</p>
-<p><a href="#legal">Conditions générales</a> · <a href="#legal">Politique de confidentialité</a> · <a href="#legal">Politique de cookies</a></p>
-<small style="color:#ffd9ea">© 2026 JR Signature · Martinique</small>
+  <img class="sig" src="images/jr-signature-transparent.svg" alt="JR Signature">
+  <p>JR Signature · Le Lamentin, 97232 Martinique · Minceur &amp; confiance en soi</p>
+  <p><a href="https://wa.me/596696058325" target="_blank" rel="noopener">WhatsApp 06 96 05 83 25</a> ·
+     <a href="https://www.instagram.com/jr_cosmectis1/" target="_blank" rel="noopener">Instagram @jr_cosmectis1</a> ·
+     <a href="https://www.tiktok.com/@jr_cosmetics972" target="_blank" rel="noopener">TikTok @jr_cosmetics972</a></p>
 </footer>
-
 <script>
-const WHATSAPP = "596696029642";
-const products = [
- {name:"La Crème Miracle – Active ultra dosée",price:65.90,oldPrice:75.90,img:"creme-miracle.jpg"},
- {name:"Bissap Slimming Powder",img:"poudre-minceur-bissap.jpg",options:[{label:"150 g",price:45.90},{label:"300 g",price:75.90}]},
- {name:"BIM / Activ Slimming – Coupe faim (30 pcs)",price:45.90,oldPrice:75.90,img:"bim-activ-coupe-faim.jpg"},
- {name:"Éclair Coupe Faim – 30 gélules",price:110.90,img:"eclair-coupe-faim.jpg"},
- {name:"Sirop 3 en 1",price:110.90,img:"sirop-3-en-1.jpg"},
- {name:"Pack Découverte (offre 50 premières clientes)",price:77.77,img:"pack-d%C3%A9couverte.jpg",alt:"pack-de%CC%81couverte.jpg"},
- {name:"Kit Patch Minceur + sa crème",price:79.90,img:"kit-patch-minceur.jpg"},
- {name:"Kit Ventre Plat – Sirop et gélules",price:79.99,img:"kit-ventre-plat.jpg"},
- {name:"Gamme Ventre Plat – Routine en 3 étapes",price:210.90,img:"gamme-ventre-plat.jpg"},
- {name:"Gamme Minceur (BIM Slimming, Activ Slimming, Slim 7Day)",price:250.90,img:"gamme-minceur-complete.jpg"},
- {name:"Kits Volume & Galbe",price:310,img:"kits-volume-galbe.jpg"},
- {name:"Pack Slimming Patch + Slimming Fit + Trio Fessier + Crème Miracle",price:250.90,img:"pack-slimming-fessier.jpg"},
- {name:"Kit Intime Mon Yoni",price:210.90,img:"kit-intime-mon-yoni.jpg"},
- {name:"Ferticlean Hormonal – Complément alimentaire",price:130.90,img:"ferticlean.jpg"},
- {name:"Kit Booster – Gommage, huile, crème, gélules, poudre",preorder:true,img:"kit-booster.jpg"},
- {name:"Sirop Prise de Poids – 1000 ml",price:null,img:"sirop-prise-de-poids.jpg"},
- {name:"Slimming Activ – 36 capsules",price:null,img:"slimming-activ.jpg"},
- {name:"BIM Slimming – Fat Burner",price:null,img:"bim-slimming.jpg"}
-];
-
-let cart=[];
-
-function euros(n){return n.toLocaleString("fr-FR",{style:"currency",currency:"EUR"});}
-
-function askPrice(i){
- const p=products[i];
- const msg=p.preorder?"Bonjour JR Signature ! Je souhaite pré-commander : "+p.name+". Pouvez-vous me proposer une commande personnalisée ?":"Bonjour JR Signature ! Quel est le prix de : "+p.name+" ?";
- window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg),"_blank");
-}
-
-function priceHTML(p){
- if(p.preorder) return '<div class="price" style="font-size:17px">Commande personnalisée</div><span class="tag">Pré-commande uniquement</span>';
- if(p.options) return '<div class="price" style="font-size:18px">À partir de '+euros(Math.min(...p.options.map(o=>o.price)))+'</div>'
-  +'<select id="opt-'+products.indexOf(p)+'">'+p.options.map((o,j)=>'<option value="'+j+'">'+o.label+' – '+euros(o.price)+'</option>').join("")+'</select>';
- if(p.price===null) return '<div class="price">Prix sur demande</div>';
- return '<div class="price">'+(p.oldPrice?'<s style="color:#999;font-size:16px;font-weight:normal">'+euros(p.oldPrice)+'</s> ':'')+euros(p.price)+'</div>'
-  +(p.oldPrice?'<span class="tag">🔥 Promo</span>':'');
-}
-
-function showProducts(){
- document.getElementById("products").innerHTML=products.map((p,i)=>`
- <div class="product">
- <a class="picture" href="${p.img}" target="_blank"><img src="${p.img}" alt="${p.name}" loading="lazy" ${p.alt?`onerror="this.onerror=null;this.src='${p.alt}'"`:""}></a>
- <h3>${p.name}</h3>
- ${priceHTML(p)}
- ${(p.preorder||p.price===null)
-  ?`<button class="btn" onclick="askPrice(${i})">${p.preorder?"Pré-commander sur WhatsApp":"Demander le prix sur WhatsApp"}</button>`
-  :`<button class="btn" onclick="add(${i})">Ajouter au panier</button>`}
- </div>
- `).join("");
-}
-
-function add(i){
- const p=products[i];
- if(p.options){
-  const o=p.options[Number(document.getElementById("opt-"+i).value)];
-  cart.push({name:p.name+" ("+o.label+")",price:o.price});
- } else { cart.push({name:p.name,price:p.price}); }
- renderCart();
-}
-
-function renderCart(){
- const area=document.getElementById("cart-items");
- area.innerHTML=cart.length?cart.map((p,i)=>`
- <p>${p.name} — ${euros(p.price)}
- <button onclick="removeItem(${i})">✕</button></p>
- `).join(""):"Votre panier est vide.";
- document.getElementById("total").textContent=euros(cart.reduce((s,p)=>s+p.price,0));
-}
-
-function removeItem(i){cart.splice(i,1);renderCart();}
-
-function orderWhatsApp(){
- if(!cart.length){alert("Votre panier est vide.");return;}
- const total=cart.reduce((s,p)=>s+p.price,0);
- const details=cart.map(p=>p.name+" : "+euros(p.price)).join("\n");
- const message="Bonjour JR Signature ! Je souhaite commander :\n"+details+"\nTotal : "+euros(total)+"\nMerci de me confirmer la disponibilité et la livraison.";
- window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message),"_blank");
-}
-
-showProducts();
-renderCart();
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+  const f=b.dataset.filter;
+  document.querySelectorAll('.card').forEach(c=>c.style.display=(f==='Tout'||c.dataset.cat===f)?'':'none');
+}));
 </script>
 </body>
 </html>
